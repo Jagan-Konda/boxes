@@ -1,0 +1,54 @@
+/* Write your code here. */
+.bg-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+.heading {
+  font-family: 'Roboto';
+  font-size: 28px;
+}
+.boxes-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #ffffff;
+  font-family: 'Bree-Serif';
+  margin-right: 35px;
+  margin-bottom: 35px;
+}
+.small {
+  background-color: #fbbf24;
+  height: 200px;
+  width: 200px;
+}
+.medium {
+  background-color: #38bdf8;
+  height: 250px;
+  width: 250px;
+}
+.large {
+  background-color: #ec4899;
+  height: 300px;
+  width: 300px;
+}
+
+@media (min-width: 768px) {
+  .bg-container {
+    height: 100vh;
+  }
+  .heading {
+    font-size: 48px;
+  }
+  .boxes-container {
+    display: flex;
+    flex-direction: row;
+    align-items: flex-end;
+  }
+}
